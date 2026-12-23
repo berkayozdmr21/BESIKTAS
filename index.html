@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kara Kartal'ın uçuşu</title>
+<meta name="description" content="Beşiktaş'ın tarihi, stadı, Nevzat Demir Tesisleri, futbolcuları ve tribünü. Kaydırdıkça ilerleyen 3D taraftar sitesi.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M0 0h6.4v32H0zM12.8 0h6.4v32h-6.4zM25.6 0H32v32h-6.4z' fill='%23050505'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sahne" aria-hidden="true"></canvas>
+
+<div class="acilis" id="acilis" role="status" aria-label="Site yükleniyor"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<header class="ust">
+  <a class="marka" href="#bas">Beşiktaş</a>
+  <nav aria-label="Bölümler">
+    <a href="#tarih">Tarih</a>
+    <a href="#stat">Stat</a>
+    <a href="#tesis">Tesisler</a>
+    <a href="#kadro">Kadro</a>
+    <a href="#tribun">Tribün</a>
+  </nav>
+</header>
+
+<main id="murekkep">
+
+  <section id="bas" data-shot="hero" style="--boy:190">
+    <div class="sabit">
+      <h1 class="dev" aria-label="Beşiktaş"><span aria-hidden="true">B</span><span aria-hidden="true">E</span><span aria-hidden="true">Ş</span><span aria-hidden="true">İ</span><span aria-hidden="true">K</span><span aria-hidden="true">T</span><span aria-hidden="true">A</span><span aria-hidden="true">Ş</span></h1>
+      <p class="spot">1903'ten beri siyah ile beyaz. Kaydır, kartalın peşinden Serencebey'den Kapalı'ya uç.</p>
+    </div>
+  </section>
+
+  <section id="tarih" data-shot="y1903" style="--boy:200">
+    <div class="sabit">
+      <article class="kare" data-ara="0 1">
+        <h2><span class="gizli">1903: </span>Serencebey'de bir bahçede başladı</h2>
+        <p>1902 sonbaharında 22 genç, Osman Paşa Konağı'nın bahçesinde jimnastik yapıyordu. Mart 1903'te kulüp oldular. Futbol şubesi Ağustos 1911'de açıldı.</p>
+      </article>
+    </div>
+  </section>
+
+  <section data-shot="kara" style="--boy:260">
+    <div class="sabit">
+      <article class="kare" data-ara="0 .5">
+        <h2>&ldquo;Haydi Kara Kartallar! Hücum edin Kara Kartallar!&rdquo;</h2>
+        <p>19 Ocak 1941, Şeref Stadı. Beşiktaş, Süleymaniye'nin önünde ama hücumu bırakmıyor. Tribünden balıkçı Mehmet Galin'in sesi yükseliyor.</p>
+      </article>
+      <article class="kare" data-ara=".5 1">
+        <h2>Maç 6-0 bitti, lakap kaldı</h2>
+        <p>O gün gol atanlardan biri Baba Hakkı'ydı. Hakkı Yeten siyah beyazlı formayla 439 maçta 382 gol attı.</p>
+      </article>
+    </div>
+  </section>
+
+  <section data-shot="y1992" style="--boy:190">
+    <div class="sabit">
+      <article class="kare" data-ara="0 1">
+        <h2><span class="gizli">1992: </span>30 maç, sıfır yenilgi</h2>
+        <p>1991-92 sezonunda Beşiktaş ligi 23 galibiyet ve 7 beraberlikle, hiç kaybetmeden şampiyon bitirdi. Takımın başında Gordon Milne vardı.</p>
+      </article>
+    </div>
+  </section>
+
+  <section data-shot="y2003" style="--boy:170">
+    <div class="sabit">
+      <article class="kare" data-ara="0 1">
+        <h2><span class="gizli">2003: </span>Yüzüncü yaşta şampiyon</h2>
+        <p>Kulüp 100. yılını 2002-03 lig şampiyonluğuyla kutladı.</p>
+      </article>
+    </div>
+  </section>
+
+  <section data-shot="y2021" style="--boy:190">
+    <div class="sabit">
+      <article class="kare" data-ara="0 1">
+        <h2><span class="gizli">2021: </span>Aynı sezonda iki kupa</h2>
+        <p>2020-21'de lig ve Türkiye Kupası birlikte geldi. Müzede bugün 16 lig şampiyonluğu, 11 Türkiye Kupası ve 10 Süper Kupa var.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="stat" data-shot="stat" style="--boy:620">
+    <div class="sabit">
+      <article class="kare" data-ara="0 .19">
+        <h2>Dolmabahçe'de, Boğaz'ın kıyısında</h2>
+        <p>Tüpraş Stadyumu, Dolmabahçe Sarayı'nın ve saat kulesinin yanı başında. Denizden bakınca manzarayı kapatmasın diye yüksekliği 32 metrenin altında tutuldu.</p>
+      </article>
+      <article class="kare" data-ara=".19 .42">
+        <p class="sayac"><output id="koltuk">0</output><span>koltuk</span></p>
+        <p>Tribünde yanan her nokta bir koltuk. Stat dolduğunda 42.684 nokta yanıyor.</p>
+      </article>
+      <article class="kare" data-ara=".42 .68">
+        <h2>Dalgalı tribün, kablolu çatı</h2>
+        <p>Tribün köşelerde alçalır, ortalarda yükselir. Boğaz tarafı manzara görünsün diye alçaktır. Eski Açık'ın iki kulesi ve demir kapısı İnönü'den yadigâr.</p>
+      </article>
+      <article class="kare" data-ara=".68 1">
+        <h2>İlk golleri unutma</h2>
+        <p>1947'de İnönü'deki ilk golü Süleyman Seba attı. 11 Nisan 2016'da yeni stattaki ilk gol Mario Gómez'den geldi, Beşiktaş Bursaspor'u 3-2 yendi.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="tesis" data-shot="tesis" style="--boy:560">
+    <div class="sabit">
+      <article class="kare" data-ara="0 .2">
+        <h2>Nevzat Demir Tesisleri</h2>
+        <p>Takımın Ümraniye'deki evi. Ormanın içinde 145 dönüm. 26 Temmuz 2002'de açıldı, adını yapımına en büyük katkıyı veren iş insanından aldı.</p>
+      </article>
+      <article class="kare" data-ara=".2 .4">
+        <h2>Kamp, altyapı, basın</h2>
+        <p>A takım kamp binası, altyapı kamp binası ve basın merkezi aynı alanda. Sahalar hibrit çim.</p>
+      </article>
+      <article class="kare" data-ara=".4 .63">
+        <h2>Rondoda sekize iki</h2>
+        <p>Ortadaki iki kişi topu kapana kadar koşar. Gün burada pasla başlar.</p>
+      </article>
+      <article class="kare" data-ara=".63 .84">
+        <h2>Sonra kaleye</h2>
+        <p>Duvar pası, koşu, vuruş, sıradaki.</p>
+      </article>
+      <article class="kare" data-ara=".84 1">
+        <h2>Akademi de burada büyüyor</h2>
+        <p>Futbol akademisinin yeni sahası Mayıs 2023'te Twente U16 maçıyla açıldı.</p>
+      </article>
+      <p class="dipnot">Yerleşim çizimi temsilidir.</p>
+    </div>
+  </section>
+
+  <section id="kadro" data-shot="kadro" style="--boy:560">
+    <div class="sabit">
+      <article class="kare" data-ara="0 .27">
+        <h2>Vincenzo Italiano'nun Beşiktaş'ı</h2>
+        <p>İtalyan teknik direktör Haziran 2026'da geldi. Takım ligin ilk 16 haftasını 35 puanla ikinci sırada kapattı: 11 galibiyet, 2 beraberlik, 3 yenilgi.</p>
+        <p class="ufak">Örnek 4-2-3-1 dizilişi. Veriler 20 Aralık 2026 tarihli.</p>
+      </article>
+      <div class="oyuncu" data-ara=".36 1.01">
+        <div class="kimlik" aria-live="polite">
+          <h2 id="oAd">Orkun Kökçü</h2>
+          <p id="oBilgi"></p>
+          <p id="oNot" class="ufak"></p>
+        </div>
+        <div class="gez">
+          <button type="button" id="onceki" aria-label="Önceki oyuncu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <button type="button" id="sonraki" aria-label="Sonraki oyuncu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+          <span>Formayı sürükleyip çevirebilirsin.</span>
+        </div>
+        <div class="numaralar" id="numaralar" role="group" aria-label="Forma numarası seç"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tribun" data-shot="tribun" style="--boy:480">
+    <div class="sabit">
+      <article class="kare" data-ara="0 .24">
+        <h2>Kapalı'da herkesin elinde bir karton</h2>
+        <p><span class="fare">Fareyi</span><span class="parmak">Parmağını</span> tribünün üzerinde gezdir, kartonlar peşinden gelsin.</p>
+      </article>
+      <article class="kare" data-ara=".24 .52">
+        <h2>Çarşı her şeye karşı</h2>
+        <p>1982'de semtin çarşısında kuruldu. Tribünden kan bağışına, Van'a ve deprem bölgesine uzandı. Şubat 2023'te sahaya binlerce oyuncak attılar.</p>
+      </article>
+      <div class="koro" data-ara=".52 1.01">
+        <form id="koreo" autocomplete="off">
+          <label for="yazi">Koreografiyi sen yaz</label>
+          <div class="satir"><input id="yazi" name="yazi" type="text" maxlength="12" placeholder="Adını yaz" enterkeyhint="go"><button type="submit">Tribüne aç</button></div>
+        </form>
+        <div class="dugmeler">
+          <button type="button" data-koreo="karsilikli">Siyah! Beyaz!</button>
+          <button type="button" data-koreo="kartal">Kartal</button>
+          <button type="button" data-koreo="cubuklu">Çubuklu</button>
+        </div>
+        <div class="ses">
+          <button type="button" id="bagir"><b>Basılı tut, bağır</b><i aria-hidden="true"></i></button>
+          <p><output id="db">62</output> dB</p>
+          <p class="ufak">132 dB: 24 Ekim 2007, Liverpool maçında İnönü'de ölçülen değer. Resmî rekor sayılmadı.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="son" data-shot="veda" style="--boy:260">
+    <div class="sabit">
+      <p class="soz kare" data-ara="0 1.01"><span>Şerefinle oyna,</span> <span>hakkınla kazan.</span></p>
+    </div>
+    <footer>
+      <p>Bu bir taraftar çalışmasıdır, Beşiktaş JK'nin resmî sitesi değildir. Kulüp arması ve sponsor logosu kullanılmadı, formadaki yazılar temsilidir.</p>
+      <p>Kadro ve lig bilgileri 20 Aralık 2026 tarihli. Kaynaklar: Vikipedi, kartalix.com, CNN Türk, TFF TamSaha.</p>
+      <a href="#bas">Baştan uç</a>
+    </footer>
+  </section>
+</main>
+
+<noscript><link rel="stylesheet" href="css/duz.css"><p class="yok">Animasyonlar için tarayıcında JavaScript açık olmalı.</p></noscript>
+
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/feathers.js"></script>
+<script src="js/stadium.js"></script>
+<script src="js/facility.js"></script>
+<script src="js/jersey.js"></script>
+<script src="js/tifo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+/* 3D veya JavaScript yoksa: aynı içerik düz akışta okunur */
+.acilis, #sahne, .oyuncu, .koro, .dipnot, .sayac { display: none; }
+#murekkep, .ust { mix-blend-mode: normal; }
+.ust { position: static; }
+section, #son .sabit, .sabit { height: auto; position: static; }
+.dev, .spot, .kare, footer { position: static; visibility: visible; opacity: 1; width: auto; padding: 0 var(--kenar); margin: 2.6rem 0 0; }
+.dev span, .kare p, .k > span { transform: none; opacity: 1; }
+.dev { font-size: 17vw !important; }
+footer { padding-bottom: 2rem; }
