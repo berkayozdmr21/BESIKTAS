@@ -1,10 +1,14 @@
 # Kara Kartal'ın uçuşu
 
-<a href="video/tam-tur.mp4"><img src="video/acilis.webp" width="100%" alt="8.600 tüyden oluşan kartal uçuyor, BEŞİKTAŞ yazısının harfleri fareyle genişleyip daralıyor"></a>
+<img src="video/acilis.webp" width="100%" alt="8.600 tüyden oluşan kartal uçuyor, BEŞİKTAŞ yazısının harfleri fareyle genişleyip daralıyor">
 
 Beşiktaş'ı baştan sona animasyonla anlatan bir taraftar sitesi. Sayfayı kaydırdıkça kartalın peşinden 1903'e, Dolmabahçe'ye, Nevzat Demir Tesisleri'ne, futbolcuların formalarına ve Kapalı'ya gidiyorsun.
 
-**[▶ Tam turu izle](video/tam-tur.mp4)** (2 dakika, sessiz)
+## Tam tur
+
+Sitenin baştan sona iki dakikalık, sessiz videosu:
+
+https://github.com/user-attachments/assets/a6d62eb9-0c04-48a5-bfdc-2ac5fb579356
 
 ## Siteyi aç
 
